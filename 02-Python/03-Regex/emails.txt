@@ -1,0 +1,22 @@
+Hello,
+
+This is a sample document for testing Regular Expressions in Python. 
+Below are some contact details for our research departments.
+
+Primary Contacts:
+- For general inquiries, email us at: info@site.com
+- Technical support is available at: support@work.net
+- Careers and HR department: hr_office@corp.biz
+
+Special Project Teams (NLP and Computer Vision):
+- Researcher Alpha: john_doe@gmail.com
+- Developer Beta: dev123@domain.org
+- Project Manager: manager@startup.xyz
+
+user@company.ir 
+
+
+Please reach out to help@desk.biz if you encounter any issues with the file processing.
+
+Best regards,
+The AI Development Team
